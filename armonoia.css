@@ -2050,7 +2050,7 @@ footer .peligro {
 .fondo-intro {
   background-color: #12091c;
   background-image:
-    url("img/fondo-fase1.jpeg"),
+    url("img/fondo-fase1.png"),
     radial-gradient(circle at 18% 22%, rgba(158, 240, 0, 0.38), transparent 42%),
     radial-gradient(circle at 86% 74%, rgba(158, 240, 0, 0.2), transparent 48%),
     repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.05) 0 3px, transparent 3px 64px),
@@ -2098,7 +2098,7 @@ footer .peligro {
 .fondo-cierre {
   background-color: #2b1a3c;
   background-image:
-    url("img/fondo-fase5.jpeg"),
+    url("img/fondo-fase5.webp"),
     radial-gradient(circle at 50% 28%, rgba(255, 255, 255, 0.45), transparent 55%),
     radial-gradient(circle at 50% 120%, rgba(255, 0, 84, 0.25), transparent 55%),
     linear-gradient(180deg, #3a2750, #2b1a3c);
